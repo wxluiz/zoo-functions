@@ -35,15 +35,11 @@ const objetoFinal = (obj) => {
 
 function getEmployeesCoverage(obj) {
   if (obj === undefined) return data.employees.map((element) => objeto(element));
-  // try {
   if (data.employees.some((element) => obj
     .id === element.id || obj.name === element.firstName || obj.name === element.lastName)) {
     return objetoFinal(obj);
   }
   throw new Error('Informações inválidas');
-  // } catch (error) {
-  //   return error.message;
-  // }
 }
 
 module.exports = getEmployeesCoverage;
